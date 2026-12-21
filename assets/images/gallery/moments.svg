@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustrasi meja cafe dengan dua minuman">
+<rect width="800" height="600" fill="#EADCCB"/>
+<rect x="0" y="420" width="800" height="180" fill="#DFC8B0"/>
+<rect x="80" y="70" width="230" height="250" rx="115" fill="#FAF9F6" opacity=".25"/>
+<path d="M560 0 v120" stroke="#3A2A20" stroke-width="3"/><path d="M510 120 h100 l-20 50 h-60z" fill="#B4825A"/><ellipse cx="560" cy="200" rx="120" ry="40" fill="#B4825A" opacity=".18"/>
+<rect x="250" y="360" width="300" height="16" rx="8" fill="#3A2A20"/><rect x="390" y="376" width="20" height="140" fill="#3A2A20"/><rect x="340" y="510" width="120" height="10" rx="5" fill="#3A2A20"/>
+<g><rect x="295" y="318" width="44" height="42" rx="8" fill="#FAF9F6"/><path d="M339 328 q16 6 0 22" stroke="#FAF9F6" stroke-width="6" fill="none"/></g>
+<g><rect x="455" y="300" width="40" height="60" rx="6" fill="#F7F2EB" opacity=".9"/><rect x="459" y="322" width="32" height="34" rx="4" fill="#9C6B43"/><rect x="472" y="282" width="5" height="40" fill="#B4825A"/></g>
+<g fill="#7A4E2D"><rect x="140" y="330" width="90" height="16" rx="8"/><rect x="150" y="346" width="12" height="150"/><rect x="208" y="346" width="12" height="150"/><rect x="140" y="240" width="16" height="100" rx="8"/></g>
+<g fill="#7A4E2D"><rect x="570" y="330" width="90" height="16" rx="8"/><rect x="580" y="346" width="12" height="150"/><rect x="638" y="346" width="12" height="150"/><rect x="644" y="240" width="16" height="100" rx="8"/></g>
+<g fill="#6F8F52"><rect x="700" y="380" width="50" height="60" rx="6" fill="#B4825A"/><ellipse cx="712" cy="350" rx="18" ry="40"/><ellipse cx="740" cy="345" rx="16" ry="44"/><ellipse cx="726" cy="330" rx="14" ry="48"/></g>
+</svg>

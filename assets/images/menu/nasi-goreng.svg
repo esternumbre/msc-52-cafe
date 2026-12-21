@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustrasi sepiring nasi goreng dengan telur mata sapi">
+<rect width="800" height="600" fill="#DFC8B0"/>
+<rect x="0" y="420" width="800" height="180" fill="#B4825A" opacity=".25"/>
+<ellipse cx="400" cy="470" rx="300" ry="48" fill="#3A2A20" opacity=".2"/>
+<ellipse cx="400" cy="400" rx="300" ry="120" fill="#FAF9F6"/>
+<ellipse cx="400" cy="395" rx="235" ry="88" fill="#F1E9DF"/>
+<path d="M230 400 q170-170 340 0 q-170 50-340 0z" fill="#C98A47"/>
+<g fill="#A86A33"><circle cx="300" cy="370" r="6"/><circle cx="350" cy="330" r="6"/><circle cx="420" cy="340" r="6"/><circle cx="470" cy="360" r="6"/><circle cx="390" cy="375" r="6"/><circle cx="520" cy="385" r="6"/><circle cx="330" cy="390" r="6"/><circle cx="440" cy="300" r="6"/></g>
+<g fill="#7E9A4C"><rect x="380" y="320" width="14" height="6" rx="3" transform="rotate(20 380 320)"/><rect x="460" y="330" width="14" height="6" rx="3" transform="rotate(-15 460 330)"/><rect x="320" y="355" width="14" height="6" rx="3" transform="rotate(40 320 355)"/><rect x="500" y="350" width="14" height="6" rx="3" transform="rotate(10 500 350)"/></g>
+<ellipse cx="420" cy="292" rx="72" ry="44" fill="#FFFDF8"/><circle cx="428" cy="290" r="24" fill="#F2A93B"/>
+<g fill="#C4472F"><ellipse cx="225" cy="420" rx="26" ry="14"/><ellipse cx="575" cy="420" rx="22" ry="12"/></g>
+<g fill="#E9C46A"><path d="M600 380 l60 -20 l-10 30z"/><path d="M615 405 l55 -5 l-14 24z"/></g>
+<g transform="translate(110 180) rotate(-12)"><rect width="18" height="260" rx="9" fill="#806B5A"/><ellipse cx="9" cy="-10" rx="26" ry="38" fill="#806B5A"/></g>
+</svg>

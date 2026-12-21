@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Alamat GitHub Pages: https://esternumbre.github.io/msc-52-cafe/ -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://esternumbre.github.io/msc-52-cafe/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://esternumbre.github.io/msc-52-cafe/menu.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://esternumbre.github.io/msc-52-cafe/about.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://esternumbre.github.io/msc-52-cafe/gallery.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://esternumbre.github.io/msc-52-cafe/contact.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esternumbre.github.io/msc-52-cafe/links.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+</urlset>

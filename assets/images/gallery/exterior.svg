@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustrasi sementara tampak depan cafe">
+<rect width="800" height="600" fill="#2B1B14"/>
+<circle cx="640" cy="110" r="46" fill="#DFC8B0" opacity=".9"/>
+<path d="M0 300 L90 230 L150 270 L240 180 L320 250 L380 220 L470 290 L560 240 L640 280 L800 220 L800 600 L0 600Z" fill="#3D2A20"/>
+<rect x="150" y="250" width="500" height="290" fill="#DFC8B0"/>
+<path d="M130 250 L400 170 L670 250Z" fill="#7A4E2D"/>
+<rect x="150" y="250" width="500" height="22" fill="#B4825A"/>
+<g fill="#2B1B14" opacity=".9"><rect x="190" y="310" width="150" height="120" rx="8"/><rect x="460" y="310" width="150" height="120" rx="8"/></g>
+<g fill="#F2C27A" opacity=".75"><rect x="200" y="320" width="130" height="100" rx="5"/><rect x="470" y="320" width="130" height="100" rx="5"/></g>
+<rect x="360" y="330" width="80" height="210" rx="6" fill="#7A4E2D"/><circle cx="425" cy="440" r="5" fill="#DFC8B0"/>
+<rect x="300" y="200" width="200" height="40" rx="20" fill="#2B1B14"/>
+<text x="400" y="227" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#DFC8B0">MSC 5.2</text>
+<rect x="0" y="540" width="800" height="60" fill="#1E130E"/>
+<text x="400" y="580" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#C8B9AA">Ilustrasi sementara — ganti dengan foto tampak depan</text>
+</svg>

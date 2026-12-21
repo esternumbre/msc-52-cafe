@@ -1,0 +1,4 @@
+{
+  "_note": "Promo aktif. Kosong = section promo di Beranda disembunyikan. Format item: {\"id\":\"P01\",\"title\":\"...\",\"description\":\"...\",\"image_url\":\"assets/images/...\",\"start_date\":\"2027-01-01\",\"end_date\":\"2027-01-31\",\"status\":\"active\"}",
+  "items": []
+}

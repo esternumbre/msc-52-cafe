@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://esternumbre.github.io/msc-52-cafe/sitemap.xml

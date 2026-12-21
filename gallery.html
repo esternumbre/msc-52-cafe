@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galeri — MSC 5.2 Cafe, Cafe di Jayapura Papua</title>
+  <meta name="claude:search" content="Galeri foto MSC 5.2 Cafe dengan filter kategori, grid masonry, dan lightbox dengan navigasi sebelumnya/berikutnya.">
+  <meta name="description" content="Galeri MSC 5.2 Cafe: interior, kopi, makanan, dan momen di coffee shop Angkasa, Jayapura.">
+  <meta name="keywords" content="MSC 5.2 Cafe, cafe di Angkasa Jayapura, coffee shop Jayapura, cafe Jayapura Papua, tempat nongkrong Jayapura">
+  <meta name="theme-color" content="#2B1B14">
+  <!-- SEO: alamat GitHub Pages (ubah bila memakai domain sendiri) -->
+  <link rel="canonical" href="https://esternumbre.github.io/msc-52-cafe/gallery.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="MSC 5.2 Cafe">
+  <meta property="og:title" content="Galeri — MSC 5.2 Cafe, Cafe di Jayapura Papua">
+  <meta property="og:description" content="Galeri MSC 5.2 Cafe: interior, kopi, makanan, dan momen di coffee shop Angkasa, Jayapura.">
+  <meta property="og:url" content="https://esternumbre.github.io/msc-52-cafe/gallery.html">
+  <meta property="og:image" content="https://esternumbre.github.io/msc-52-cafe/assets/images/branding/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Galeri — MSC 5.2 Cafe, Cafe di Jayapura Papua">
+  <meta name="twitter:description" content="Galeri MSC 5.2 Cafe: interior, kopi, makanan, dan momen di coffee shop Angkasa, Jayapura.">
+  <meta name="twitter:image" content="https://esternumbre.github.io/msc-52-cafe/assets/images/branding/og-image.png">
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Beranda",
+      "item": "https://esternumbre.github.io/msc-52-cafe/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Galeri",
+      "item": "https://esternumbre.github.io/msc-52-cafe/gallery.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body data-page="gallery" id="top">
+  <a href="#main" class="skip-link btn btn-primary btn-sm">Lewati ke konten</a>
+  <div id="site-header" style="height:109px"></div>
+
+  <main id="main" x-data="galleryApp" @keydown.window="onKey($event)">
+
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="absolute -right-10 -bottom-10 w-48 h-48 dots" aria-hidden="true"></div>
+      <div class="container-site relative">
+        <ol class="crumbs"><li><a href="index.html">Beranda</a></li><li aria-hidden="true">/</li><li aria-current="page">Galeri</li></ol>
+        <h1 id="page-title" class="display-xl">Galeri</h1>
+        <p class="lead mt-5">Interior cafe, kopi & minuman, makanan, dan aktivitas di MSC 5.2 Cafe, Angkasa – Jayapura.</p>
+        <p class="sample-note mt-6" x-show="sample" x-cloak><i class="fa-regular fa-image" aria-hidden="true"></i> Foto minuman dari papan menu kami. Gambar bertanda "Ilustrasi" akan diganti foto asli MSC 5.2 Cafe.</p>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container-site">
+        <div class="pill-row mb-8" role="group" aria-label="Filter kategori galeri" x-show="state === 'ready'" x-cloak>
+          <button type="button" class="pill" :aria-pressed="(active === 'all').toString()" @click="active = 'all'">Semua <span class="count" x-text="items.length"></span></button>
+          <template x-for="c in categories" :key="c">
+            <button type="button" class="pill" :aria-pressed="(active === c).toString()" @click="active = c"><span x-text="c"></span><span class="count" x-text="items.filter(i => i.category === c).length"></span></button>
+          </template>
+        </div>
+
+        <div class="masonry" x-show="state === 'loading'" aria-hidden="true">
+          <template x-for="i in 6" :key="i"><div class="skeleton" :style="'height:' + (180 + (i % 3) * 70) + 'px'"></div></template>
+        </div>
+
+        <div class="masonry" x-show="state === 'ready'" x-cloak>
+          <template x-for="(g, i) in filtered" :key="g.id">
+            <button type="button" class="tile" @click="open(i)" :aria-label="'Perbesar: ' + (g.caption || g.category)">
+              <img :src="g.image" :alt="g.alt" loading="lazy" decoding="async" width="800" height="600" class="!h-auto">
+              <span class="tile-cap"><span class="block text-xs opacity-80" x-text="g.category"></span><span x-text="g.caption"></span></span>
+              <span class="tile-flag" x-show="g.sample"><i class="fa-regular fa-image" aria-hidden="true"></i> Ilustrasi · ganti foto asli</span>
+            </button>
+          </template>
+        </div>
+
+        <div class="empty" x-show="state === 'empty'" x-cloak><i class="fa-regular fa-images" aria-hidden="true"></i><strong>Galeri segera hadir</strong>Foto suasana MSC 5.2 Cafe sedang disiapkan.</div>
+        <div class="empty" x-show="state === 'error'" x-cloak><i class="fa-solid fa-wifi" aria-hidden="true"></i><strong>Galeri belum bisa dimuat</strong><button type="button" class="btn btn-primary btn-sm mt-4" @click="fetch(true)">Coba lagi</button></div>
+      </div>
+    </section>
+
+    <section class="section-sm bg-warm on-beige">
+      <div class="container-site flex flex-wrap items-center justify-between gap-6">
+        <div><h2 class="display-md">Rasakan suasananya langsung</h2><p class="mt-2" x-text="$store.biz.hoursSummary"></p></div>
+        <div class="flex flex-wrap gap-3">
+          <a :href="$store.biz.directionsUrl" target="_blank" rel="noopener" class="btn btn-primary"><i class="fa-solid fa-location-arrow" aria-hidden="true"></i> Petunjuk arah</a>
+          <a x-show="$store.biz.igUrl" x-cloak :href="$store.biz.igUrl" target="_blank" rel="noopener" class="btn btn-outline"><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" x-show="index >= 0" x-cloak x-transition.opacity role="dialog" aria-modal="true" aria-label="Penampil foto"
+         @touchstart.passive="onTouchStart($event)" @touchend.passive="onTouchEnd($event)" @click.self="close()">
+      <div class="flex items-center justify-between p-4">
+        <p class="font-num text-sm opacity-80"><span x-text="index + 1"></span> / <span x-text="filtered.length"></span></p>
+        <button type="button" class="lb-btn" x-ref="lbClose" @click="close()" aria-label="Tutup"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+      </div>
+      <div class="grid grid-cols-[auto_1fr_auto] items-center gap-2 px-2 sm:px-6 min-h-0" @click.self="close()">
+        <button type="button" class="lb-btn" @click="prev()" aria-label="Foto sebelumnya"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+        <template x-if="current"><img :src="current.image" :alt="current.alt" :key="current.id"></template>
+        <button type="button" class="lb-btn" @click="next()" aria-label="Foto berikutnya"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <div class="p-5 text-center" x-show="current">
+        <p class="font-semibold" x-text="current && current.caption"></p>
+        <p class="text-sm opacity-70" x-text="current && current.category"></p>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/sheets.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.8/dist/cdn.min.js" defer></script>
+</body>
+</html>

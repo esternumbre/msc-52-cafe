@@ -1,0 +1,153 @@
+{
+ "_note": "Galeri. Foto minuman diambil dari papan menu MSC 5.2 Cafe. Item dengan \"sample\": true adalah ilustrasi sementara — ganti image_url dengan foto asli lalu hapus \"sample\". Kategori: Interior Cafe, Kopi & Minuman, Makanan, Aktivitas.",
+ "items": [
+  {
+   "id": "G01",
+   "image_url": "assets/images/menu/iced-latte.webp",
+   "category": "Kopi & Minuman",
+   "caption": "Kopi susu dingin",
+   "status": "active"
+  },
+  {
+   "id": "G02",
+   "image_url": "assets/images/menu/vanilla-oreo-frappe.webp",
+   "category": "Kopi & Minuman",
+   "caption": "Vanilla Oreo Frappe",
+   "status": "active"
+  },
+  {
+   "id": "G03",
+   "image_url": "assets/images/menu/cappuccino.webp",
+   "category": "Kopi & Minuman",
+   "caption": "Cappuccino",
+   "status": "active"
+  },
+  {
+   "id": "G04",
+   "image_url": "assets/images/menu/kitkat-frappe.webp",
+   "category": "Kopi & Minuman",
+   "caption": "Kit Kat Frappe",
+   "status": "active"
+  },
+  {
+   "id": "G05",
+   "image_url": "assets/images/menu/jus-hijau.webp",
+   "category": "Kopi & Minuman",
+   "caption": "Green Tea / Matcha",
+   "status": "active"
+  },
+  {
+   "id": "G06",
+   "image_url": "assets/images/menu/lemon-tea.webp",
+   "category": "Kopi & Minuman",
+   "caption": "Lemon Tea",
+   "status": "active"
+  },
+  {
+   "id": "G07",
+   "image_url": "assets/images/menu/chocolate.webp",
+   "category": "Kopi & Minuman",
+   "caption": "Chocolate",
+   "status": "active"
+  },
+  {
+   "id": "G08",
+   "image_url": "assets/images/menu/jus-merah.webp",
+   "category": "Kopi & Minuman",
+   "caption": "Jus Buah Naga",
+   "status": "active"
+  },
+  {
+   "id": "G09",
+   "image_url": "assets/images/menu/americano.webp",
+   "category": "Kopi & Minuman",
+   "caption": "Americano",
+   "status": "active"
+  },
+  {
+   "id": "G10",
+   "image_url": "assets/images/menu/yakult-mangga.webp",
+   "category": "Kopi & Minuman",
+   "caption": "Mango Yakult",
+   "status": "active"
+  },
+  {
+   "id": "G11",
+   "image_url": "assets/images/menu/frappe-cup.webp",
+   "category": "Kopi & Minuman",
+   "caption": "Frappe dalam cangkir",
+   "status": "active"
+  },
+  {
+   "id": "G12",
+   "image_url": "assets/images/menu/milky-hot.webp",
+   "category": "Kopi & Minuman",
+   "caption": "Minuman cokelat hangat",
+   "status": "active"
+  },
+  {
+   "id": "G13",
+   "image_url": "assets/images/gallery/interior.svg",
+   "category": "Interior Cafe",
+   "caption": "Area duduk",
+   "status": "active",
+   "sample": true
+  },
+  {
+   "id": "G14",
+   "image_url": "assets/images/gallery/counter.svg",
+   "category": "Interior Cafe",
+   "caption": "Meja bar",
+   "status": "active",
+   "sample": true
+  },
+  {
+   "id": "G15",
+   "image_url": "assets/images/gallery/pour-over.svg",
+   "category": "Kopi & Minuman",
+   "caption": "Kopi seduh manual",
+   "status": "active",
+   "sample": true
+  },
+  {
+   "id": "G16",
+   "image_url": "assets/images/gallery/moments.svg",
+   "category": "Aktivitas",
+   "caption": "Ngopi bersama teman",
+   "status": "active",
+   "sample": true
+  },
+  {
+   "id": "G17",
+   "image_url": "assets/images/gallery/evening.svg",
+   "category": "Interior Cafe",
+   "caption": "Suasana malam",
+   "status": "active",
+   "sample": true
+  },
+  {
+   "id": "G18",
+   "image_url": "assets/images/menu/nasi-goreng.svg",
+   "category": "Makanan",
+   "caption": "Nasi Goreng Spesial",
+   "status": "active",
+   "sample": true
+  },
+  {
+   "id": "G19",
+   "image_url": "assets/images/menu/mie-kuah.svg",
+   "category": "Makanan",
+   "caption": "Mie Kuah",
+   "status": "active",
+   "sample": true
+  },
+  {
+   "id": "G20",
+   "image_url": "assets/images/gallery/exterior.svg",
+   "category": "Eksterior Cafe",
+   "caption": "Tampak depan MSC 5.2 Cafe (ilustrasi sementara)",
+   "status": "active",
+   "sample": true
+  }
+ ]
+}

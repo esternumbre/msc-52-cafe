@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu — MSC 5.2 Cafe | Coffee Shop Jayapura</title>
+  <meta name="claude:search" content="Katalog menu digital MSC 5.2 Cafe dengan filter kategori, pencarian, detail produk, dan tombol cetak menu. Kartu produk bergambar dalam nuansa krem dan cokelat kopi.">
+  <meta name="description" content="Menu dan harga MSC 5.2 Cafe: kopi mulai Rp15.000, signature, milky, frappe, teh & yakult, jus, dan makanan. Angkasa, Jayapura.">
+  <meta name="keywords" content="MSC 5.2 Cafe, cafe di Angkasa Jayapura, coffee shop Jayapura, cafe Jayapura Papua, tempat nongkrong Jayapura">
+  <meta name="theme-color" content="#2B1B14">
+  <!-- SEO: alamat GitHub Pages (ubah bila memakai domain sendiri) -->
+  <link rel="canonical" href="https://esternumbre.github.io/msc-52-cafe/menu.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="MSC 5.2 Cafe">
+  <meta property="og:title" content="Menu — MSC 5.2 Cafe | Coffee Shop Jayapura">
+  <meta property="og:description" content="Menu dan harga MSC 5.2 Cafe: kopi mulai Rp15.000, signature, milky, frappe, teh & yakult, jus, dan makanan. Angkasa, Jayapura.">
+  <meta property="og:url" content="https://esternumbre.github.io/msc-52-cafe/menu.html">
+  <meta property="og:image" content="https://esternumbre.github.io/msc-52-cafe/assets/images/branding/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Menu — MSC 5.2 Cafe | Coffee Shop Jayapura">
+  <meta name="twitter:description" content="Menu dan harga MSC 5.2 Cafe: kopi mulai Rp15.000, signature, milky, frappe, teh & yakult, jus, dan makanan. Angkasa, Jayapura.">
+  <meta name="twitter:image" content="https://esternumbre.github.io/msc-52-cafe/assets/images/branding/og-image.png">
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Beranda",
+      "item": "https://esternumbre.github.io/msc-52-cafe/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Menu",
+      "item": "https://esternumbre.github.io/msc-52-cafe/menu.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body data-page="menu" id="top">
+  <a href="#main" class="skip-link btn btn-primary btn-sm">Lewati ke konten</a>
+  <div id="site-header" style="height:109px"></div>
+
+  <main id="main" x-data="menuApp" @keydown.escape.window="selected ? close() : closeBoard()" @keydown.arrow-right.window="board >= 0 && (board = (board + 1) % boards.length)" @keydown.arrow-left.window="board >= 0 && (board = (board - 1 + boards.length) % boards.length)">
+
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="absolute -right-10 -bottom-10 w-48 h-48 dots" aria-hidden="true"></div>
+      <div class="container-site relative">
+        <ol class="crumbs no-print"><li><a href="index.html">Beranda</a></li><li aria-hidden="true">/</li><li aria-current="page">Menu</li></ol>
+        <h1 id="page-title" class="display-xl">Menu Kami</h1>
+        <p class="lead mt-5">Kopi, racikan signature, milky, frappe, teh & yakult, jus, dan makanan di MSC 5.2 Cafe, Angkasa – Jayapura.</p>
+        <div class="flex flex-wrap gap-3 mt-8 no-print">
+          <button type="button" class="btn btn-primary" @click="printMenu()"><i class="fa-solid fa-print" aria-hidden="true"></i> Cetak menu</button>
+          <a x-show="$store.biz.waUrl" x-cloak :href="$store.biz.wa('Halo MSC 5.2 Cafe, saya ingin bertanya tentang menu hari ini.')" target="_blank" rel="noopener" class="btn btn-wa"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Tanya menu</a>
+          <a :href="$store.biz.directionsUrl" target="_blank" rel="noopener" class="btn btn-outline"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Lihat Lokasi</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Header khusus versi cetak -->
+    <div class="print-only container-site">
+      <p><strong>MSC 5.2 Cafe</strong> · <span x-text="$store.biz.address"></span></p>
+      <p x-text="$store.biz.hoursSummary"></p>
+    </div>
+
+    <!-- Filter & pencarian (sticky) -->
+    <div class="sticky z-30 bg-cafe/95 backdrop-blur border-b border-line no-print" style="top: var(--header-h)">
+      <div class="container-site py-4 grid gap-3 lg:grid-cols-[1fr_320px] lg:items-center">
+        <div class="pill-row" role="group" aria-label="Filter kategori menu">
+          <button type="button" class="pill" :aria-pressed="(active === 'all').toString()" @click="setCategory('all')">Semua Menu <span class="count" x-text="items.length"></span></button>
+          <template x-for="c in categories" :key="c.key">
+            <button type="button" class="pill" :aria-pressed="(active === c.key).toString()" @click="setCategory(c.key)">
+              <i class="fa-solid" :class="c.icon" aria-hidden="true"></i><span x-text="c.name"></span><span class="count" x-text="countFor(c.key)"></span>
+            </button>
+          </template>
+        </div>
+        <label class="search block">
+          <span class="sr-only">Cari menu</span>
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          <input type="search" id="menu-search" class="field" placeholder="Cari menu, mis. Aren Latte" x-model.debounce.150ms="query" autocomplete="off">
+        </label>
+      </div>
+    </div>
+
+    <section class="section-sm" aria-live="polite">
+      <div class="container-site">
+
+        <p class="text-sm text-muted mb-8 no-print" x-show="state === 'ready'" x-cloak><i class="fa-regular fa-image mr-1" aria-hidden="true"></i> Foto bersifat ilustrasi dan mewakili kategorinya. Harga dalam rupiah<span x-show="missingPrices">; menu tanpa harga dapat ditanyakan di kasir atau via WhatsApp</span>.</p>
+
+        <!-- Loading -->
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3" x-show="state === 'loading'" aria-hidden="true">
+          <template x-for="i in 6" :key="i"><div><div class="skeleton aspect-[4/3]"></div><div class="skeleton h-5 w-2/3 mt-4"></div><div class="skeleton h-4 w-full mt-3"></div></div></template>
+        </div>
+
+        <!-- Error -->
+        <div class="empty" x-show="state === 'error'" x-cloak>
+          <i class="fa-solid fa-wifi" aria-hidden="true"></i><strong>Menu belum bisa dimuat</strong>
+          <p>Periksa koneksi internet Anda, lalu coba lagi.</p>
+          <button type="button" class="btn btn-primary btn-sm mt-4" @click="fetch(true)">Coba lagi</button>
+        </div>
+
+        <!-- Daftar menu: per kategori, atau hasil pencarian -->
+        <div x-show="state === 'ready'" x-cloak class="grid gap-14 no-print">
+          <p class="text-muted -mb-8" x-show="searching"><span x-text="results.length"></span> hasil untuk "<strong class="text-ink" x-text="query.trim()"></strong>"<span x-show="active !== 'all'"> di kategori terpilih</span></p>
+          <template x-for="g in groups" :key="g.key">
+            <section :id="'cat-' + g.key" :aria-label="g.name">
+              <div class="flex items-center gap-3 mb-6" x-show="!searching">
+                <span class="info-icon"><i class="fa-solid" :class="g.icon" aria-hidden="true"></i></span>
+                <h2 class="display-md" x-text="g.name"></h2>
+                <span class="flex-1 h-px bg-line ml-2" aria-hidden="true"></span>
+              </div>
+              <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3" x-show="g.items.length">
+                <template x-for="item in g.items" :key="item.id">
+                  <article class="card h-full flex flex-col">
+                        <button type="button" class="card-btn flex-1 flex flex-col" @click="open(item)" :aria-label="'Lihat detail ' + item.name">
+                          <span class="media ratio-4-3 block">
+                            <img :src="item.image || 'assets/images/placeholder.svg'" :alt="'Ilustrasi ' + item.name" width="800" height="600" loading="lazy" decoding="async">
+                            <span class="badge" x-show="item.label" x-text="item.label"></span>
+                          </span>
+                          <span class="p-5 flex flex-col flex-1">
+                            <span class="flex flex-wrap gap-2"><span class="chip" x-text="item.category"></span><template x-for="o in item.options" :key="o"><span class="chip !bg-cafe" x-text="o"></span></template></span>
+                            <span class="serif h-card mt-3 block" x-text="item.name"></span>
+                            <span class="text-muted text-[.95rem] mt-2 flex-1 block" x-text="item.description"></span>
+                          </span>
+                        </button>
+                        <div class="mx-5 mb-5 pt-4 border-t border-line flex items-center justify-between gap-3">
+                          <span class="price" x-show="item.priceText" x-text="item.priceText"></span>
+                          <span class="price-pending" x-show="!item.priceText">Harga di kasir</span>
+                          <button type="button" class="btn btn-primary btn-sm btn-add" @click="$store.cart.add(item)" :aria-label="'Tambah ' + item.name + ' ke keranjang'">
+                            <i class="fa-solid fa-plus" aria-hidden="true"></i> Tambah<span class="font-num" x-show="$store.cart.qtyOf(item.id)" x-text="' (' + $store.cart.qtyOf(item.id) + ')'"></span>
+                          </button>
+                        </div>
+                      </article>
+                </template>
+              </div>
+              <div class="empty !py-8" x-show="!g.items.length && !searching">
+                <strong>Menu <span x-text="g.name"></span> sedang dilengkapi</strong>
+                Pilihan lengkap tersedia di cafe<span x-show="$store.biz.waUrl"> — atau tanyakan via WhatsApp</span>.
+              </div>
+              <div class="empty" x-show="!g.items.length && searching">
+                <i class="fa-solid fa-mug-saucer" aria-hidden="true"></i><strong>Menu tidak ditemukan</strong>
+                <p>Coba kata lain, atau lihat semua kategori.</p>
+                <button type="button" class="btn btn-outline btn-sm mt-4" @click="query=''; setCategory('all')">Reset pencarian</button>
+              </div>
+            </section>
+          </template>
+        </div>
+
+        <!-- Papan menu (gambar menu cetak) -->
+        <section class="mt-20 no-print" aria-labelledby="boards-title" x-show="boards.length" x-cloak>
+          <div class="section-head !mb-6"><div><p class="eyebrow">Papan menu</p><h2 id="boards-title" class="display-md">Lihat menu versi gambar</h2></div></div>
+          <div class="pill-row !gap-4" role="list">
+            <template x-for="(b, i) in boards" :key="b.image">
+              <button type="button" role="listitem" class="tile !w-[200px] sm:!w-[230px] aspect-[3/4]" @click="openBoard(i)" :aria-label="'Perbesar papan menu ' + b.title">
+                <img :src="b.image" :alt="'Papan menu ' + b.title + ' MSC 5.2 Cafe'" loading="lazy" decoding="async" width="720" height="960" class="absolute inset-0">
+                <span class="tile-cap" x-text="b.title"></span>
+              </button>
+            </template>
+          </div>
+        </section>
+
+        <!-- Daftar ringkas untuk versi cetak -->
+        <div class="print-only">
+          <template x-for="g in categories" :key="'p' + g.key">
+            <div x-show="itemsFor(g.key).length" style="break-inside: avoid; margin-bottom: 12pt">
+              <h2 style="font-size: 15pt; border-bottom: 1px solid #999; padding-bottom: 3pt; margin-bottom: 6pt" x-text="g.name"></h2>
+              <template x-for="item in itemsFor(g.key)" :key="'p' + item.id">
+                <p style="display: flex; justify-content: space-between; gap: 12pt; margin: 0 0 5pt">
+                  <span><strong x-text="item.name"></strong><br><span style="font-size: 9.5pt; color: #444" x-text="item.description"></span></span>
+                  <span style="white-space: nowrap" x-text="item.priceText || '—'"></span>
+                </p>
+              </template>
+            </div>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modal detail produk -->
+    <div class="overlay no-print" x-show="selected" x-cloak x-transition.opacity @click.self="close()" role="dialog" aria-modal="true" aria-labelledby="dlg-title">
+      <div class="dialog" x-show="selected" x-transition>
+        <button type="button" class="dialog-close" x-ref="closeBtn" @click="close()" aria-label="Tutup detail"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+        <template x-if="selected">
+          <div class="grid md:grid-cols-2">
+            <div class="media ratio-4-3 md:aspect-auto md:min-h-full"><img :src="selected.image || 'assets/images/placeholder.svg'" :alt="'Ilustrasi ' + selected.name" class="md:absolute md:inset-0"></div>
+            <div class="p-6 sm:p-8">
+              <div class="flex flex-wrap gap-2"><span class="chip" x-text="selected.category"></span><span class="badge" x-show="selected.label" x-text="selected.label"></span></div>
+              <h2 id="dlg-title" class="display-md mt-4" x-text="selected.name"></h2>
+              <p class="text-muted mt-3" x-text="selected.description"></p>
+              <div class="mt-4" x-show="selected.options.length"><p class="label">Pilihan</p><div class="flex flex-wrap gap-2"><template x-for="o in selected.options" :key="o"><span class="chip" x-text="o"></span></template></div></div>
+              <p class="mt-6"><span class="price text-2xl" x-show="selected.priceText" x-text="selected.priceText"></span><span class="price-pending" x-show="!selected.priceText">Harga belum tercantum di papan menu — tanyakan di kasir<span x-show="$store.biz.waUrl"> atau via WhatsApp</span>.</span></p>
+              <div class="grid gap-3 mt-8">
+                <div class="flex items-center gap-3">
+                  <div class="qty" role="group" aria-label="Jumlah">
+                    <button type="button" @click="qty = Math.max(1, qty - 1)" :disabled="qty <= 1" aria-label="Kurangi jumlah"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>
+                    <span class="font-num" aria-live="polite" x-text="qty"></span>
+                    <button type="button" @click="qty = Math.min(window.MSCCart.MAX_QTY, qty + 1)" :disabled="qty >= window.MSCCart.MAX_QTY" aria-label="Tambah jumlah"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+                  </div>
+                  <button type="button" class="btn btn-primary flex-1" @click="addSelected()"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Tambah ke Keranjang</button>
+                </div>
+                <p class="text-sm text-muted" x-show="selected.priceText" x-text="'Subtotal: ' + window.MSCCart.money(selected.price * qty)"></p>
+                <p class="text-sm text-muted" x-show="$store.cart.qtyOf(selected.id)" x-text="'Sudah di keranjang: ' + $store.cart.qtyOf(selected.id)"></p>
+                <button type="button" class="btn btn-outline btn-block" x-show="$store.cart.count" @click="close(); $store.cart.show()"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Lihat keranjang</button>
+                <button type="button" class="btn btn-outline btn-block" @click="close()">Kembali ke menu</button>
+              </div>
+            </div>
+          </div>
+        </template>
+      </div>
+    </div>
+
+    <!-- Penampil papan menu -->
+    <div class="lightbox no-print" x-show="board >= 0" x-cloak x-transition.opacity role="dialog" aria-modal="true" aria-label="Papan menu" @click.self="closeBoard()">
+      <div class="flex items-center justify-between p-4">
+        <p class="text-sm opacity-80"><span x-text="boards[board] && boards[board].title"></span> · <span class="font-num" x-text="(board + 1) + ' / ' + boards.length"></span></p>
+        <button type="button" class="lb-btn" x-ref="boardClose" @click="closeBoard()" aria-label="Tutup"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+      </div>
+      <div class="grid grid-cols-[auto_1fr_auto] items-center gap-2 px-2 sm:px-6 min-h-0" @click.self="closeBoard()">
+        <button type="button" class="lb-btn" @click="board = (board - 1 + boards.length) % boards.length" aria-label="Papan sebelumnya"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+        <template x-if="board >= 0"><img :src="boards[board].image" :alt="'Papan menu ' + boards[board].title" class="!max-h-[80dvh]"></template>
+        <button type="button" class="lb-btn" @click="board = (board + 1) % boards.length" aria-label="Papan berikutnya"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <div class="h-6"></div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/sheets.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/menu.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.8/dist/cdn.min.js" defer></script>
+</body>
+</html>

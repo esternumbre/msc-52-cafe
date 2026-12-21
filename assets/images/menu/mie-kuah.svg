@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustrasi semangkuk mie kuah hangat">
+<rect width="800" height="600" fill="#E6D3BE"/>
+<circle cx="130" cy="110" r="120" fill="#FAF9F6" opacity=".35"/>
+<ellipse cx="400" cy="500" rx="270" ry="36" fill="#3A2A20" opacity=".2"/>
+<path d="M150 300 h500 q-20 200 -250 200 q-230 0 -250 -200z" fill="#7A4E2D"/>
+<ellipse cx="400" cy="300" rx="250" ry="70" fill="#FAF9F6"/>
+<ellipse cx="400" cy="304" rx="222" ry="56" fill="#D79B55"/>
+<g fill="none" stroke="#F4D58D" stroke-width="7" stroke-linecap="round">
+<path d="M220 300 q40-30 80 0 t80 0 t80 0 t80 0"/><path d="M240 320 q40-26 80 0 t80 0 t80 0 t70 0"/><path d="M260 282 q40-24 80 0 t80 0 t80 0"/></g>
+<g fill="#6F9B4A"><ellipse cx="300" cy="275" rx="34" ry="12" transform="rotate(-20 300 275)"/><ellipse cx="520" cy="285" rx="30" ry="11" transform="rotate(15 520 285)"/></g>
+<circle cx="450" cy="280" r="26" fill="#FFFDF8"/><circle cx="450" cy="280" r="12" fill="#F2A93B"/>
+<g fill="none" stroke="#FAF9F6" stroke-width="6" stroke-linecap="round" opacity=".8"><path d="M330 200 q-16-30 0-60 t0-60"/><path d="M400 190 q-16-30 0-60 t0-60"/><path d="M470 200 q-16-30 0-60 t0-60"/></g>
+<g transform="rotate(-25 610 230)"><rect x="560" y="120" width="12" height="230" rx="6" fill="#3A2A20"/><rect x="590" y="120" width="12" height="230" rx="6" fill="#3A2A20"/></g>
+</svg>
