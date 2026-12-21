@@ -10,7 +10,7 @@ Website statis tanpa backend dan tanpa langkah build: cukup unggah ke GitHub Pag
 
 - Logo resmi MSC 5.2 (header, footer, beranda, tentang kami, links, favicon, gambar share).
 - Menu lengkap dan harga dari papan menu: Kopi (16), Signature (8), Milky (7), Frappe (2), Teh & Yakult (10), Jus (7). Lima papan menu juga tampil sebagai gambar di halaman Menu.
-- WhatsApp 0823-4536-5015 dan Instagram @msc_5.2_angkasa (tombol pesan, formulir kontak, tombol melayang).
+- WhatsApp 0812-4779-7865 dan Instagram @msc_5.2_angkasa (tombol pesan, formulir kontak, tombol melayang).
 - Seluruh teks dalam Bahasa Indonesia.
 - Tema latar gelap cokelat.
 - Copyright: © MSC 5.2 Cafe - EsterProject2026 (diatur di `config.js` → `copyright`).

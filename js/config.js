@@ -51,7 +51,7 @@ window.MSC_CONFIG = {
      instagram : username tanpa @, contoh 'msc52cafe'
      google_review_url : link "Tulis ulasan" dari Google Business Profile
                          (kosong → tombol review membuka listing Google Maps) */
-  whatsapp: '0823-4536-5015',
+  whatsapp: '0812-4779-7865',
   instagram: 'msc_5.2_angkasa',
   google_review_url: '',
 
