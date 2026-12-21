@@ -23,6 +23,7 @@ document.addEventListener('alpine:init', () => {
     async init() {
       await this.fetch();
       window.addEventListener('hashchange', () => this.fromHash());
+      this.$watch('query', () => this.scrollToResults());
     },
 
     async fetch(fresh = false) {
@@ -51,6 +52,17 @@ document.addEventListener('alpine:init', () => {
       this.active = key;
       this.query = '';
       history.replaceState(null, '', key === 'all' ? location.pathname : `#${key}`);
+      this.scrollToResults();
+    },
+    // Setelah filter berubah, daftar bisa jauh lebih pendek: bawa pengunjung kembali ke awal hasil
+    scrollToResults() {
+      this.$nextTick(() => {
+        const box = this.$refs.results; if (!box) return;
+        const bar = document.querySelector('[aria-label="Filter kategori menu"]');
+        const stickyH = (document.querySelector('.site-header')?.offsetHeight || 0) + (bar?.closest('.sticky')?.offsetHeight || 0);
+        const top = box.getBoundingClientRect().top + window.scrollY - stickyH;
+        if (window.scrollY > top) window.scrollTo({ top, behavior: 'smooth' });
+      });
     },
 
     countFor(key) { return this.items.filter((i) => slug(i.category) === key).length; },
