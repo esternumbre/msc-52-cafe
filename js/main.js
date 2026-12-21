@@ -149,6 +149,7 @@
         </div>
       </div>
       <div id="mobile-nav" class="mobile-panel lg:hidden" x-show="open" x-cloak x-transition.opacity
+           :style="open ? 'top:' + Math.max(0, $root.getBoundingClientRect().bottom) + 'px' : ''"
            x-effect="document.body.style.overflow = open ? 'hidden' : ''">
         <nav aria-label="Navigasi seluler">
           ${NAV.map((n) => `<a class="mobile-link" href="${n.href}"${cur(n.key)} @click="open=false">${n.label}<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>`).join('')}

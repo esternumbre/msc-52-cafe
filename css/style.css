@@ -143,8 +143,12 @@ textarea.field { min-height: 130px; resize: vertical; }
 /* ---------- Announcement bar & header ---------- */
 .announce { background: var(--deep-bg); color: var(--muted); font-size: .85rem; border-bottom: 1px solid rgba(255,255,255,.06); }
 .announce a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
-.site-header { position: sticky; top: 0; z-index: 50; height: var(--header-h); background: rgba(43,33,27,.82); backdrop-filter: blur(14px) saturate(140%); -webkit-backdrop-filter: blur(14px) saturate(140%); border-bottom: 1px solid rgba(255,255,255,.08); transition: background-color .35s ease, box-shadow .35s ease, border-color .35s ease; }
-.site-header.is-scrolled { background: rgba(43,27,20,.9); border-color: rgba(255,255,255,.12); box-shadow: 0 14px 34px -20px rgba(0,0,0,.9); }
+.site-header { position: sticky; top: 0; z-index: 50; height: var(--header-h); border-bottom: 1px solid rgba(255,255,255,.08); transition: border-color .35s ease, box-shadow .35s ease; }
+/* Efek kaca dipasang di ::before, bukan di header: backdrop-filter pada header akan membuat
+   panel menu mobile (position: fixed) terkurung setinggi header. */
+.site-header::before { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(43,33,27,.82); backdrop-filter: blur(14px) saturate(140%); -webkit-backdrop-filter: blur(14px) saturate(140%); transition: background-color .35s ease; }
+.site-header.is-scrolled { border-color: rgba(255,255,255,.12); box-shadow: 0 14px 34px -20px rgba(0,0,0,.9); }
+.site-header.is-scrolled::before { background: rgba(43,27,20,.9); }
 .site-header .brand img { transition: transform .35s ease; }
 .site-header.is-scrolled .brand img { transform: scale(.9); }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); }
